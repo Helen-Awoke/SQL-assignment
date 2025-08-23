@@ -1,0 +1,94 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f8f8f8;
+  padding: 20px;
+}
+
+/* HEADER */
+.site-header {
+  background: lightcoral;
+  padding: 20px;
+  border: 4px solid darkred;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* NAVIGATION */
+.navbar {
+  background: #444;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* CONTAINER */
+.container {
+  background: lightblue;
+  padding: 20px;
+  border: 3px dashed navy;
+  margin: 20px 0;
+}
+
+.container h2 {
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: seagreen;
+  color: white;
+  border: 2px solid darkgreen;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: darkgreen;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  flex: 1;
+  background: #fff3e6;
+  border: 2px solid orange;
+  padding: 15px;
+  margin: 5px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
